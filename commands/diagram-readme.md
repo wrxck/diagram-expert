@@ -1,3 +1,7 @@
+---
+description: Analyse a project and improve its README with detailed Mermaid diagrams
+---
+
 # /diagram:readme
 
 Analyse a project and improve its README with detailed Mermaid diagrams.

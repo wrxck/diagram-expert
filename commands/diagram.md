@@ -1,3 +1,7 @@
+---
+description: Generate a Mermaid diagram from a description or by analysing the current codebase
+---
+
 # /diagram
 
 Generate a Mermaid diagram from a description or by analysing the current codebase.
