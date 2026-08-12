@@ -1,3 +1,8 @@
+---
+name: diagram-expert
+description: Create detailed, accurate Mermaid diagrams for software architecture, data flows, ERDs, sequences, and more
+---
+
 # diagram-expert
 
 Create detailed, accurate Mermaid diagrams for software architecture, data flows, ERDs, sequences, and more. Improve READMEs with visual documentation.
